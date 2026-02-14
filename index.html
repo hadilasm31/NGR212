@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngozistes du Royaume - Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo/logo.png" alt="Logo Ngozistes du Royaume">
+                <span><span class="logo-ngozistes">Ngozistes</span> <span class="logo-royaume">du Royaume</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="activites.html">Activités</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="adhesion.html" class="btn-adhesion">Adhérer</a></li>
+                <li><a href="login.html" class="btn-login"><i class="fas fa-user"></i> Connexion</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1><span class="hero-ngozistes">Ngozistes</span> <span class="hero-royaume">du Royaume</span></h1>
+            <p class="slogan">Solidarité-Unité-Entraide - Le K6K est Esprit</p>
+            <div class="hero-buttons">
+                <a href="adhesion.html" class="btn-primary">Adhérer</a>
+                <a href="activites.html" class="btn-secondary">Voir nos activités</a>
+            </div>
+        </div>
+        <div class="hero-video">
+            <video autoplay muted loop playsinline poster="images/hero/hero-poster.jpg">
+                <source src="images/hero/hero-video.mp4" type="video/mp4">
+                <source src="images/hero/hero-video.webm" type="video/webm">
+                <img src="images/hero/hero-fallback.jpg" alt="Ngozistes du Royaume" class="video-fallback">
+            </video>
+            <button class="video-control" aria-label="Contrôle vidéo">
+                <i class="fas fa-pause"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Historique -->
+    <section class="historique">
+        <div class="container">
+            <h2>Notre Histoire</h2>
+            <div class="timeline" id="timeline-container">
+                <!-- Les éléments de la timeline seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Missions & Objectifs -->
+    <section class="missions">
+        <div class="container">
+            <h2>Nos Missions</h2>
+            <div class="cards-grid" id="missions-container">
+                <!-- Les missions seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Événements passés -->
+    <section class="events-past">
+        <div class="container">
+            <h2>Nos derniers événements</h2>
+            <div class="events-grid" id="past-events-container">
+                <!-- Les événements passés seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie photos -->
+    <section class="gallery">
+        <div class="container">
+            <h2>Galerie photos</h2>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="activities">Activités</button>
+                <button class="filter-btn" data-filter="events">Événements</button>
+            </div>
+            <div class="gallery-grid" id="gallery-container">
+                <!-- Les photos de la galerie seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Prochains événements -->
+    <section class="upcoming-events">
+        <div class="container">
+            <h2>À venir</h2>
+            <div class="upcoming-grid" id="upcoming-events-container">
+                <!-- Les événements à venir seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistiques -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid" id="stats-container">
+                <!-- Les statistiques seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Appel à l'adhésion -->
+    <section class="cta">
+        <div class="container">
+            <h2>Rejoignez l'aventure !</h2>
+            <p>Devenez acteur du changement et participez à nos actions</p>
+            <a href="adhesion.html" class="btn-cta">Rejoignez-nous</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3><span class="footer-ngozistes">Ngozistes</span> <span class="footer-royaume">du Royaume</span></h3>
+                    <p>Ensemble, construisons un avenir meilleur</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:ngozisteduroyaume@gmail.com" style="color: white; text-decoration: none;">ngozisteduroyaume@gmail.com</a></p>
+                    <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/17vqMhXRjk/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@ngozisteduroyaume?_r=1&_t=ZN-93tws3CbylC" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ngozistes du Royaume. Tous droits réservés.</p>
+                <a href="#">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox pour la galerie -->
+    <div class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" src="">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
